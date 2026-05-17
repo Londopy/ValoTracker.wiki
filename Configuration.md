@@ -1,5 +1,5 @@
 # Configuration
-
+ 
 ValoTracker stores its config at:
 
 ```
