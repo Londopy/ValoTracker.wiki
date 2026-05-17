@@ -5,7 +5,7 @@
 - **OS:** Windows 10 or Windows 11 (64-bit)
 - **VALORANT** installed and running (you must be in a match or agent select)
 - No Rust, Python, or other runtime needed for the pre-built binaries
-
+ 
 ---
 
 ## Option 1 — Installer (Recommended)
