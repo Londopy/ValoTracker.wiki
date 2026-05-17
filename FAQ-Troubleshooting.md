@@ -1,6 +1,6 @@
 # FAQ / Troubleshooting
 
----
+--- 
 
 ## "No match detected" / table never loads
 
