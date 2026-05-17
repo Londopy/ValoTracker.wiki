@@ -1,5 +1,5 @@
-# ValoTracker
-
+# ValoTrackr
+ 
 **Real-time VALORANT match tracker — view live player ranks, stats, agents, and party info directly in your terminal.**
 
 ValoTracker reads from VALORANT's own local client API (no login required, no third-party account) and displays a live table of all 10 players the moment you enter agent select.
